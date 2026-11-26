@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Mutation Testing Deployment-Gate Enforcement Logic Across Fairness, Security and Compliance Gates"
+authors:
+  - family-names: "Olowe"
+    given-names: "Oluwadarasimi"
+license: MIT
+repository-code: "https://github.com/LovableLynx/bias-recruitment-testing"
+date-released: "2026-11-26"

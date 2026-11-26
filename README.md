@@ -174,7 +174,14 @@ pytest tests/ -v
 Proof-of-concept, part of pre-PhD research for a Software Engineering PhD
 proposal on continuous bias detection in AI recruitment systems.
 
-## Citation
+## How to cite this work
+
+If you use this code or build on its approach, please cite:
+
+> Olowe, O. (2026). *Mutation Testing Deployment-Gate Enforcement Logic
+> Across Fairness, Security and Compliance Gates*. Manuscript under review.
+
+## Dataset citation
 
 Peña, A., Serna, I., Morales, A., & Fierrez, J. (2020). Bias in Multimodal
 AI: Testbed for Fair Automatic Recruitment. *CVPR Workshops*.
