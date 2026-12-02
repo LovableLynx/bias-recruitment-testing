@@ -1,0 +1,10 @@
+{
+  "title": "Replication package for: Mutation Testing Deployment-Gate Enforcement Logic Across Fairness, Security and Compliance Gates",
+  "upload_type": "software",
+  "description": "Code, frozen inputs and raw results for a mutation-testing study of three CI deployment gates (fairness, security and compliance). See REPLICATION.md for how to check the reported numbers in seconds, run the test suites, or re-run the full mutation study.",
+  "creators": [
+    {"name": "Olowe, Oluwadarasimi", "affiliation": "Lead City University, Ibadan, Nigeria", "orcid": "0009-0008-5914-4136"}
+  ],
+  "license": "MIT",
+  "keywords": ["mutation testing", "test-suite adequacy", "continuous integration", "deployment gates", "replication package"]
+}

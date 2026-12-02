@@ -160,6 +160,11 @@ include raw gender/ethnicity columns as input features.
 - **Equalized odds difference**: error-rate (FPR/FNR) gap across groups
 - Threshold: 0.10 for both metrics
 
+## Replication
+
+See [REPLICATION.md](REPLICATION.md). To check every number reported in the paper against the raw result files in
+a few seconds, run `python scripts/check_paper_numbers.py`.
+
 ## Running locally
 
 ```bash
